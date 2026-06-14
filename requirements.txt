@@ -1,0 +1,12 @@
+# ID Photo Background Remover — Dependencies
+# ------------------------------------------
+# Install with:  pip install -r requirements.txt
+
+# Core background-removal engine
+rembg>=2.0.50
+
+# Image processing (usually bundled with rembg, but pinned for safety)
+Pillow>=10.0.0
+
+# ONNX runtime (required by rembg for inference)
+onnxruntime>=1.16.0
